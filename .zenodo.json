@@ -1,0 +1,31 @@
+{
+  "title": "Evaluating Classical Mendelian Inheritance Assumptions Against a Two-Parent Human Trait Inventory: A Pedagogical Case Study and Mathematical Audit",
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "publication_date": "2026-12-17",
+  "description": "Informal two-parent human trait inventories are widely used in introductory biology classrooms and personal explorations to predict hypothetical offspring phenotypes using single-locus Punnett squares. This working paper preserves and audits a 36-row self-reported trait spreadsheet spanning 34 distinct human phenotypes recorded across two adult individuals (Subjects A and B). We formalize the spreadsheet's implicit uniform-prior Mendelian model (75% dominant-offspring heuristic) against Hardy-Weinberg equilibrium (HWE) carrier priors, identify five concrete internal coding and probability discrepancies, and reclassify all 34 traits against contemporary human genetics literature. Only 6 of 34 traits (17.6%) approximate classical single-locus Mendelian inheritance, whereas 22 (64.7%) are polygenic or complex multifactorial and 6 (17.6%) are oligogenic/major-locus. Includes the full 8-page PDF manuscript (article.pdf), web-formatted HTML (index.html), Markdown source (article.md), and raw dataset (dataset_traits.tsv).",
+  "creators": [
+    {
+      "name": "Robinson, Andrew",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "language": "eng",
+  "keywords": [
+    "Mendelian inheritance",
+    "human genetics education",
+    "Punnett square",
+    "Hardy-Weinberg equilibrium",
+    "polygenic traits",
+    "phenotypic inventory"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://andrewrobinson8-blip.github.io/mendelian-trait-audit/",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ]
+}
