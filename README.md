@@ -1,9 +1,12 @@
 # Evaluating Classical Mendelian Inheritance Assumptions Against a Two-Parent Human Trait Inventory
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25356956.svg)](https://doi.org/10.5281/zenodo.25356956)
+
 **A Pedagogical Case Study and Mathematical Audit**
 
 **Author:** Andrew Robinson (Independent Researcher)  
 **Date:** December 17, 2026  
+**Zenodo DOI:** https://doi.org/10.5281/zenodo.25356956  
 **Live Article (GitHub Pages):** https://andrewrobinson8-blip.github.io/mendelian-trait-audit/  
 **PDF Manuscript:** [`article.pdf`](https://andrewrobinson8-blip.github.io/mendelian-trait-audit/article.pdf)  
 **Raw Dataset:** [`dataset_traits.tsv`](dataset_traits.tsv)
@@ -46,6 +49,7 @@ Informal two-parent human trait inventories are widely used in introductory biol
   year        = {2026},
   month       = dec,
   type        = {Working Paper / Pedagogical Technical Note},
-  url         = {https://andrewrobinson8-blip.github.io/mendelian-trait-audit/}
+  doi         = {10.5281/zenodo.25356956},
+  url         = {https://doi.org/10.5281/zenodo.25356956}
 }
 ```

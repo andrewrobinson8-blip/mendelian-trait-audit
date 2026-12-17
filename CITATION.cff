@@ -6,6 +6,7 @@ authors:
   - family-names: Robinson
     given-names: Andrew
 date-released: "2026-12-17"
+doi: "10.5281/zenodo.25356956"
 url: "https://andrewrobinson8-blip.github.io/mendelian-trait-audit/"
 repository-code: "https://github.com/andrewrobinson8-blip/mendelian-trait-audit"
 keywords:
