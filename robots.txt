@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://andrewrobinson8-blip.github.io/mendelian-trait-audit/sitemap.xml

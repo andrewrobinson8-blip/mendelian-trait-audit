@@ -1,0 +1,37 @@
+Section	Dominant_or_Trait	Recessive_Trait	Ashley	Drew	Pheno	Scenario_1_Homo	Scenario_2_Het	Geno	Summary_Prediction
+I	earlobe attachment		further	closer detached					
+I	tongue rolling		yes	semi					
+I	dimples		no	yes					
+I	handedness		right	right					
+I	freckles		no	no					
+I	curly hair		no	yes					
+I	color blindness		no	no	no				
+I	hairline shape		full	widows peak					
+I	asparagus smells		yes	no					
+I	PTC (phenylthiocarbamide) tastes very bitter.								
+I	bent pinkie		no	no					
+I	chin cleft		slight	slight					
+I	ring finger longer than index		yes	yes					
+I	allergies		no yes to ant	yes to different					
+II	A blood type	O blood type	O	A (Ao or AAorAb)	3/4 A 1/4 O	100% (AO)	Ao (50%) or bo(50%)		75%(AorB)
+II	Abundant body hair	Little body hair	L	L	100% (LL)			100% little body hair
+II	Astigmatism	Normal vision	A (AA or An)	A	100% (AA)	.25 nn .5 An .25AA		75% astigmatism
+II	B blood type	O blood type	O						
+II	Baldness (in male)	Not bald	N	N	(100% not bald)			100% not bald
+II	widows peak		N	Y					
+II	Broad lips	Thin lips	thin	broad (Bn or BB)		100% broad (Bn)	50%thin (nn) 50% broad(Bn)		75% broad
+II	Broad nose	Narrow nose	narrow	broad (Bn or BB)		100% broad (Bn)	50%thin (nn) 50% broad(Bn)		75% broad
+II	Dwarfism	Normal growth	normal	normal	(100% Normal)			100% Normal growth
+II	Hazel or green eyes	Blue or gray eyes	blue	green					
+II	High blood pressure	Normal blood pressure	normal/low	high					
+II	Large eyes	Small eyes							
+II	Migraine	Normal	normal	normal	100% Normal			100% Normal
+II	Mongolian Fold	No fold in eyes	no	no	No fold				
+II	Nearsightedness	Normal vision	normal (rr)	nearsightedness (RR or Rr)		100 % nearsighted (rR)	50%nearsighted (Rr) 50% normal(rr)		
+II	Rh factor (+)	No factor (Rh -)	normal	low (ll)					
+II	Second toe longest	First or big toe longest	second (21 or 22)	big toe (11)	100% second toe (12)	50% big (11) 50 %2nd (21)		75% 2nd
+II	Short stature	Tall stature	tall	normal					
+II	Six fingers	Five fingers normal	five fingers	five fingers	5				
+II	Webbed fingers	Normal fingers	normal	slight webbage					
+II	Tone deafness	Normal tone hearing	normal (TD,TD) or (TD,td)	tone deaf (td,td)	100% normal (Td)			75% Td
+II	White hair streak	Normal hair coloring	white (WW or Wn)	normal (nn)	100$ white (Wn)	50%normal (nn) 50% white		75% White

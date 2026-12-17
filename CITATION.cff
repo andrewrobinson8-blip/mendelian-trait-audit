@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "Evaluating Classical Mendelian Inheritance Assumptions Against a Two-Parent Human Trait Inventory: A Pedagogical Case Study and Mathematical Audit"
+message: "If you cite this working paper or dataset, please use the metadata below."
+type: article
+authors:
+  - family-names: Robinson
+    given-names: Andrew
+date-released: "2026-12-17"
+url: "https://andrewrobinson8-blip.github.io/mendelian-trait-audit/"
+repository-code: "https://github.com/andrewrobinson8-blip/mendelian-trait-audit"
+keywords:
+  - Mendelian inheritance
+  - human genetics education
+  - Punnett square
+  - Hardy-Weinberg equilibrium
+  - polygenic traits
+  - phenotypic inventory
+abstract: >-
+  Informal two-parent human trait inventories are widely used in introductory
+  biology classrooms and personal explorations to predict hypothetical offspring
+  phenotypes using single-locus Punnett squares. This working paper preserves
+  and audits a 36-row self-reported trait spreadsheet spanning 34 distinct human
+  phenotypes across two adult individuals, formalizing its implicit uniform-prior
+  probability model against Hardy-Weinberg equilibrium priors and reclassifying
+  each trait against modern human genetics literature.

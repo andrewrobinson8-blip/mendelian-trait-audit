@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Evaluating Classical Mendelian Inheritance Assumptions Against a Two-Parent Human Trait Inventory: A Pedagogical Case Study and Mathematical Audit</title>
+
+  <link rel="canonical" href="https://andrewrobinson8-blip.github.io/mendelian-trait-audit/" />
+
+  <!-- Google Scholar / Highwire Press Indexing Metadata -->
+  <meta name="citation_title" content="Evaluating Classical Mendelian Inheritance Assumptions Against a Two-Parent Human Trait Inventory: A Pedagogical Case Study and Mathematical Audit" />
+  <meta name="citation_author" content="Robinson, Andrew" />
+  <meta name="citation_publication_date" content="2026/12/17" />
+  <meta name="citation_online_date" content="2026/12/17" />
+  <meta name="citation_language" content="en" />
+  <meta name="citation_technical_report_institution" content="Independent Working Paper" />
+  <meta name="citation_keywords" content="Mendelian inheritance; human genetics education; Punnett square; Hardy-Weinberg prior; polygenic traits; phenotypic inventory" />
+  <meta name="citation_abstract" content="Informal two-parent human trait inventories are widely used in introductory biology classrooms and personal explorations to predict hypothetical offspring phenotypes using single-locus Punnett squares. In this pedagogical case study, we preserve and audit a 36-row self-reported trait spreadsheet spanning 34 distinct human phenotypes recorded across two adult individuals (Subjects A and B). Our evaluation combines (i) a formal probabilistic audit of the spreadsheet's implicit Mendelian calculations and (ii) a literature-grounded reclassification of each trait's genetic architecture. Mathematically, the spreadsheet's recurring 75% dominant-offspring predictions in dominant-by-recessive pairings derive from an implicit uniform 50/50 prior over homozygous dominant (DD) and heterozygous (Dd) parental genotypes. Comparing this heuristic against Hardy-Weinberg equilibrium (HWE) carrier priors shows that the marginal probability of a dominant offspring is P(Dom) = 1 / (1 + q), which equals 0.75 only at recessive allele frequency q = 1/3 and substantially overestimates transmission for rare autosomal dominant conditions (where P(Dom) approaches 0.50 as q approaches 1). The mathematical audit also identifies five concrete coding and logical discrepancies, including a marginal-versus-conditional probability mismatch in astigmatism (93.75% vs. 75%), an allele-dominance inversion in tone deafness, an ABO phenotype-genotype scope conflation, and omitted sex-influenced carrier transmission in male pattern baldness. Genetically, only 6 of the 34 distinct traits (17.6%) approximate classical single-locus Mendelian inheritance, whereas 22 traits (64.7%) are polygenic or complex multifactorial and 6 (17.6%) are oligogenic or major-locus traits with substantial modifiers." />
+  <meta name="citation_pdf_url" content="https://andrewrobinson8-blip.github.io/mendelian-trait-audit/article.pdf" />
+  <meta name="citation_fulltext_html_url" content="https://andrewrobinson8-blip.github.io/mendelian-trait-audit/" />
+  <meta name="citation_abstract_html_url" content="https://andrewrobinson8-blip.github.io/mendelian-trait-audit/" />
+
+  <!-- Dublin Core Metadata -->
+  <meta name="DC.title" content="Evaluating Classical Mendelian Inheritance Assumptions Against a Two-Parent Human Trait Inventory: A Pedagogical Case Study and Mathematical Audit" />
+  <meta name="DC.creator" content="Robinson, Andrew" />
+  <meta name="DC.date" content="2026-12-17" />
+  <meta name="DC.type" content="Text" />
+  <meta name="DC.language" content="en" />
+  <meta name="DC.identifier" content="https://andrewrobinson8-blip.github.io/mendelian-trait-audit/" />
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Evaluating Classical Mendelian Inheritance Assumptions Against a Two-Parent Human Trait Inventory: A Pedagogical Case Study and Mathematical Audit",
+    "author": {
+      "@type": "Person",
+      "name": "Andrew Robinson"
+    },
+    "datePublished": "2026-12-17",
+    "inLanguage": "en",
+    "url": "https://andrewrobinson8-blip.github.io/mendelian-trait-audit/",
+    "encoding": {
+      "@type": "MediaObject",
+      "encodingFormat": "application/pdf",
+      "contentUrl": "https://andrewrobinson8-blip.github.io/mendelian-trait-audit/article.pdf"
+    },
+    "keywords": [
+      "Mendelian inheritance",
+      "human genetics education",
+      "Punnett square",
+      "Hardy-Weinberg equilibrium",
+      "polygenic traits"
+    ]
+  }
+  </script>
+
+  <style>
+    @page {
+      size: letter;
+      margin: 0.68in 0.68in 0.72in 0.68in;
+      @bottom-center {
+        content: counter(page);
+        font-family: "Georgia", "Times New Roman", serif;
+        font-size: 9pt;
+        color: #555;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Georgia", "Times New Roman", Times, serif;
+      font-size: 9.7pt;
+      line-height: 1.43;
+      color: #1a1a1a;
+      max-width: 7.4in;
+      margin: 0 auto;
+      padding: 20px 20px 40px 20px;
+      background: #ffffff;
+    }
+
+    /* Web-only action bar (hidden in print/PDF) */
+    .web-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 8px 12px;
+      margin-bottom: 18px;
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      font-size: 8.5pt;
+    }
+
+    .web-toolbar-label {
+      color: #334155;
+      font-weight: 600;
+    }
+
+    .web-toolbar-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .web-toolbar a {
+      text-decoration: none;
+      color: #1e3a5f;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+      padding: 4px 9px;
+      font-weight: 600;
+    }
+
+    .web-toolbar a.primary {
+      background: #1e3a5f;
+      color: #ffffff;
+      border-color: #1e3a5f;
+    }
+
+    .web-toolbar a:hover {
+      opacity: 0.88;
+    }
+
+    @media print {
+      body {
+        max-width: none;
+        padding: 0;
+        margin: 0;
+      }
+      .web-toolbar {
+        display: none !important;
+      }
+    }
+
+    /* Header / Title Block */
+    .article-header {
+      text-align: center;
+      border-bottom: 1.5px solid #1f2937;
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+    }
+
+    .doc-type {
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      font-size: 8pt;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #374151;
+      margin-bottom: 8px;
+    }
+
+    h1.article-title {
+      font-size: 16.5pt;
+      line-height: 1.25;
+      font-weight: 700;
+      color: #111827;
+      margin: 0 0 10px 0;
+    }
+
+    .authors {
+      font-size: 10.8pt;
+      font-weight: 600;
+      color: #1f2937;
+      margin: 4px 0;
+    }
+
+    .affiliation {
+      font-size: 9.2pt;
+      font-style: italic;
+      color: #4b5563;
+      margin: 2px 0;
+    }
+
+    .pub-date {
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      font-size: 8.5pt;
+      color: #6b7280;
+      margin-top: 6px;
+    }
+
+    /* Abstract Box */
+    .abstract-box {
+      background: #f8fafc;
+      border-left: 3px solid #1e3a5f;
+      padding: 12px 16px;
+      margin: 0 0 18px 0;
+    }
+
+    .abstract-title {
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      font-size: 8.8pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #1e3a5f;
+      margin: 0 0 6px 0;
+    }
+
+    .abstract-box p {
+      font-size: 9.5pt;
+      line-height: 1.45;
+      margin: 0 0 8px 0;
+      text-align: justify;
+    }
+
+    .keywords {
+      font-size: 8.8pt;
+      color: #374151;
+      margin: 6px 0 0 0;
+    }
+
+    .keywords strong {
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      font-size: 8.3pt;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #1e3a5f;
+    }
+
+    /* Headings */
+    h2 {
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      font-size: 11.5pt;
+      font-weight: 700;
+      color: #1e3a5f;
+      border-bottom: 0.75px solid #cbd5e1;
+      padding-bottom: 3px;
+      margin: 20px 0 8px 0;
+      page-break-after: avoid;
+      break-after: avoid;
+    }
+
+    h3 {
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      font-size: 10pt;
+      font-weight: 700;
+      color: #1f2937;
+      margin: 13px 0 5px 0;
+      page-break-after: avoid;
+      break-after: avoid;
+    }
+
+    p {
+      margin: 0 0 9px 0;
+      text-align: justify;
+      hyphens: auto;
+    }
+
+    /* Equations */
+    .equation-block {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 10px 18px;
+      padding: 6px 10px;
+      background: #fafafa;
+      border-radius: 3px;
+      font-family: "Georgia", "Times New Roman", serif;
+      font-size: 10pt;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .equation-math {
+      flex: 1;
+      text-align: center;
+    }
+
+    .equation-num {
+      font-size: 9pt;
+      color: #4b5563;
+      min-width: 32px;
+      text-align: right;
+    }
+
+    .frac {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      vertical-align: middle;
+      margin: 0 2px;
+      line-height: 1.1;
+      font-size: 0.92em;
+    }
+
+    .frac-num {
+      border-bottom: 0.8px solid #1a1a1a;
+      padding: 0 3px 1px 3px;
+    }
+
+    .frac-den {
+      padding: 1px 3px 0 3px;
+    }
+
+    /* Tables */
+    .table-wrapper {
+      margin: 14px 0 16px 0;
+    }
+
+    .table-caption {
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.35;
+      color: #1f2937;
+      margin-bottom: 6px;
+      page-break-after: avoid;
+      break-after: avoid;
+    }
+
+    .table-caption strong {
+      color: #1e3a5f;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      font-size: 7.7pt;
+      line-height: 1.3;
+    }
+
+    thead {
+      display: table-header-group;
+    }
+
+    tr {
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    th {
+      background: #1e3a5f;
+      color: #ffffff;
+      font-weight: 600;
+      text-align: left;
+      padding: 5px 5px;
+      border-top: 1.5px solid #1e3a5f;
+      border-bottom: 1.5px solid #1e3a5f;
+    }
+
+    td {
+      padding: 4px 5px;
+      border-bottom: 0.5px solid #d1d5db;
+      vertical-align: top;
+      color: #1f2937;
+    }
+
+    tbody tr:nth-child(even) {
+      background: #f8fafc;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: 1.25px solid #1e3a5f;
+    }
+
+    .table-note {
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      font-size: 7.5pt;
+      color: #4b5563;
+      margin-top: 5px;
+      line-height: 1.35;
+    }
+
+    /* Badges */
+    .badge {
+      display: inline-block;
+      font-size: 6.8pt;
+      font-weight: 600;
+      padding: 1px 4px;
+      border-radius: 2px;
+      white-space: nowrap;
+    }
+
+    .b-mendel {
+      background: #dbeafe;
+      color: #1e40af;
+    }
+
+    .b-oligo {
+      background: #fef3c7;
+      color: #92400e;
+    }
+
+    .b-poly {
+      background: #e0e7ff;
+      color: #3730a3;
+    }
+
+    .b-multi {
+      background: #fce7f3;
+      color: #9d174d;
+    }
+
+    .flag {
+      color: #b91c1c;
+      font-weight: 600;
+    }
+
+    .ok {
+      color: #166534;
+    }
+
+    .muted {
+      color: #6b7280;
+      font-style: italic;
+    }
+
+    /* Figures */
+    .figure-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin: 14px 0 16px 0;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .figure-card {
+      border: 0.75px solid #cbd5e1;
+      border-radius: 4px;
+      padding: 10px 10px 8px 10px;
+      background: #ffffff;
+    }
+
+    .figure-caption {
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      font-size: 7.8pt;
+      line-height: 1.35;
+      color: #374151;
+      margin-top: 6px;
+    }
+
+    .figure-caption strong {
+      color: #1e3a5f;
+    }
+
+    /* Audit List */
+    ol.audit-list {
+      margin: 6px 0 10px 0;
+      padding-left: 20px;
+    }
+
+    ol.audit-list li {
+      margin-bottom: 6px;
+      text-align: justify;
+    }
+
+    /* References */
+    .references {
+      font-size: 8.8pt;
+      line-height: 1.42;
+      padding-left: 0;
+      list-style: none;
+    }
+
+    .references li {
+      padding-left: 22px;
+      text-indent: -22px;
+      margin-bottom: 6px;
+      text-align: left;
+    }
+
+    .code-inline {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 8.6pt;
+      background: #f1f5f9;
+      padding: 0 3px;
+      border-radius: 2px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="web-toolbar" aria-label="Article resources">
+    <span class="web-toolbar-label">Working Paper &bull; Open Access</span>
+    <div class="web-toolbar-links">
+      <a class="primary" href="article.pdf">Download PDF</a>
+      <a href="dataset_traits.tsv">Dataset (TSV)</a>
+      <a href="citation.bib">BibTeX</a>
+      <a href="https://github.com/andrewrobinson8-blip/mendelian-trait-audit">GitHub Repo</a>
+    </div>
+  </nav>
+
+  <header class="article-header">
+    <div class="doc-type">Working Paper &bull; Genetics Education &amp; Quantitative Audit</div>
+    <h1 class="article-title">Evaluating Classical Mendelian Inheritance Assumptions Against a Two-Parent Human Trait Inventory: A Pedagogical Case Study and Mathematical Audit</h1>
+    <div class="authors">Andrew Robinson</div>
+    <div class="affiliation">Independent Researcher</div>
+    <div class="pub-date">December 17, 2026 &bull; Preprint / Technical Note</div>
+  </header>
+
+  <section class="abstract-box">
+    <div class="abstract-title">Abstract</div>
+    <p>
+      Informal two-parent human trait inventories are widely used in introductory biology classrooms and personal explorations to predict hypothetical offspring phenotypes using single-locus Punnett squares. In this pedagogical case study, we preserve and audit a 36-row self-reported trait spreadsheet spanning 34 distinct human phenotypes recorded across two adult individuals (Subjects A and B). Our evaluation combines (i) a formal probabilistic audit of the spreadsheet's implicit Mendelian calculations and (ii) a literature-grounded reclassification of each trait's genetic architecture. Mathematically, the spreadsheet's recurring 75% dominant-offspring predictions in dominant-by-recessive pairings derive from an implicit uniform 50/50 prior over homozygous dominant (<em>DD</em>) and heterozygous (<em>Dd</em>) parental genotypes. Comparing this heuristic against Hardy&ndash;Weinberg equilibrium (HWE) carrier priors shows that the marginal probability of a dominant offspring is <em>P</em>(Dom) = 1 / (1 + <em>q</em>), which equals 0.75 only at recessive allele frequency <em>q</em> = 1/3 and substantially overestimates transmission for rare autosomal dominant conditions (where <em>P</em>(Dom) &rarr; 0.50 as <em>q</em> &rarr; 1). The mathematical audit also identifies five concrete coding and logical discrepancies, including a marginal-versus-conditional probability mismatch in astigmatism (93.75% vs. 75%), an allele-dominance inversion in tone deafness, an ABO phenotype&ndash;genotype scope conflation, and omitted sex-influenced carrier transmission in male pattern baldness. Genetically, only 6 of the 34 distinct traits (17.6%) approximate classical single-locus Mendelian inheritance, whereas 22 traits (64.7%) are polygenic or complex multifactorial and 6 (17.6%) are oligogenic or major-locus traits with substantial modifiers. Auditing everyday trait spreadsheets thus provides a transparent, quantitative bridge from introductory Punnett-square heuristics to contemporary genomic architecture.
+    </p>
+    <p class="keywords">
+      <strong>Keywords:</strong> Mendelian inheritance; human genetics pedagogy; Punnett square; Hardy&ndash;Weinberg prior; polygenic traits; phenotypic inventory
+    </p>
+  </section>
+
+  <h2>1. Introduction</h2>
+  <p>
+    Introductory genetics curricula frequently rely on observable human traits&mdash;such as earlobe attachment, tongue rolling, widow's peak, cleft chin, eye color, and relative toe length&mdash;to illustrate Gregor Mendel's laws of segregation and dominance. This pedagogical convention has also carried into informal "offspring trait prediction" spreadsheets compiled by students, educators, and couples curious about how parental phenotypes might combine in a hypothetical child. Yet decades of twin studies, linkage analyses, and large-scale genome-wide association studies (GWAS) have demonstrated that the vast majority of textbook "single-gene" human traits do not follow simple one-locus, two-allele Mendelian inheritance (McDonald, 2011; Shaffer et al., 2017; Yengo et al., 2022).
+  </p>
+  <p>
+    Beyond biological oversimplification, informal Mendelian spreadsheets also encode subtle probabilistic assumptions that are rarely stated explicitly. Whenever a parent displays a putative dominant phenotype without molecular genotyping, their genotype is unobserved&mdash;potentially homozygous dominant (<em>DD</em>) or heterozygous (<em>Dd</em>). Computing a single offspring probability requires placing a prior distribution over those two parental genotypes. In practice, spreadsheets commonly average the homozygous cross (100% dominant) and heterozygous cross (50% dominant) with equal weights, yielding a universal 75% estimate regardless of how common or rare the allele is in the population.
+  </p>
+  <p>
+    In this note, we present a complete transcription and two-stage audit of an original 36-row, two-parent human trait spreadsheet (Subjects A and B, originally labeled "Ashley" and "Drew"). First, we formalize the spreadsheet's implicit probability model, compare it to Hardy&ndash;Weinberg equilibrium (HWE) priors, and catalog internal arithmetic and coding errors. Second, we reclassify every inventoried trait against established human genetics literature to quantify the exact proportion of traits for which a classical single-locus model is biologically defensible.
+  </p>
+
+  <h2>2. Materials and Methods</h2>
+
+  <h3>2.1 Source Dataset</h3>
+  <p>
+    The empirical source material consists of a 36-row tab-separated phenotypic inventory recorded for two unrelated adult individuals: Subject A ("Ashley") and Subject B ("Drew"). The spreadsheet is organized into two structural blocks. <strong>Section I</strong> (14 rows) lists commonly taught morphological, sensory, and physiological traits without explicit dominance assignments, recording self-reported phenotypic states (e.g., <span class="code-inline">yes</span>, <span class="code-inline">no</span>, <span class="code-inline">semi</span>, <span class="code-inline">slight</span>). <strong>Section II</strong> (22 rows) lists putative "Dominant Trait in Humans" and "Recessive Trait in Humans" pairs derived from standard educational trait tables, accompanied by parental phenotypes, inferred parental genotypes, conditional Punnett-square outcomes, and pooled offspring probability estimates.
+  </p>
+  <p>
+    Across the 36 raw rows, two redundancies occur: anterior hairline shape (<span class="code-inline">hairline shape</span> in Section I and <span class="code-inline">widows peak</span> in Section II) appears twice, and the ABO blood group system is split across two rows (<span class="code-inline">A blood type / O blood type</span> and <span class="code-inline">B blood type / O blood type</span>). Consolidating these yields <strong>34 distinct human traits</strong>, of which 32 have recorded observations for both subjects and 2 (phenylthiocarbamide [PTC] bitter tasting and eye size) were left unrecorded. No molecular genotyping, clinical ophthalmic or audiometric testing, or observed offspring outcomes were collected; all phenotypic classifications represent self-reported states preserved verbatim in the accompanying supplementary file (<span class="code-inline">dataset_traits.tsv</span>).
+  </p>
+
+  <h3>2.2 Formalization of the Implicit Mendelian Probability Model</h3>
+  <p>
+    Consider a single autosomal diallelic locus with dominant allele <em>D</em> (frequency <em>p</em>) and recessive allele <em>d</em> (frequency <em>q</em> = 1 &minus; <em>p</em>), assuming complete penetrance. When an individual exhibits the recessive phenotype, their genotype is unambiguously <em>dd</em>. When an individual exhibits the dominant phenotype, their genotype belongs to {<em>DD</em>, <em>Dd</em>}. Three parental phenotypic pairings appear in the inventory:
+  </p>
+  <p>
+    <strong>1. Recessive &times; Recessive (<em>dd</em> &times; <em>dd</em>):</strong> Offspring are deterministically recessive: <em>P</em>(Dom) = 0 and <em>P</em>(Rec) = 1.
+  </p>
+  <p>
+    <strong>2. Dominant &times; Recessive ({<em>DD</em>, <em>Dd</em>} &times; <em>dd</em>):</strong> Let <em>w</em> = <em>P</em>(<em>DD</em> | Dom) denote the prior probability that the dominant-phenotype parent is homozygous. Then the marginal probability that an offspring expresses the dominant phenotype is:
+  </p>
+  <div class="equation-block">
+    <div class="equation-math">
+      <em>P</em>(Dom offspring) = <em>w</em>(1) + (1 &minus; <em>w</em>)(<span class="frac"><span class="frac-num">1</span><span class="frac-den">2</span></span>) = <span class="frac"><span class="frac-num">1 + <em>w</em></span><span class="frac-den">2</span></span>
+    </div>
+    <div class="equation-num">(1)</div>
+  </div>
+  <p>
+    The source spreadsheet implicitly adopts a uniform prior <em>w</em> = 0.5 across <em>DD</em> and <em>Dd</em>, giving <em>P</em>(Dom offspring) = (1 + 0.5)/2 = <strong>0.75</strong> (75% dominant, 25% recessive). By contrast, under random mating and Hardy&ndash;Weinberg equilibrium, the population genotype frequencies among dominant-phenotype individuals yield <em>w</em><sub>HWE</sub> = <em>p</em><sup>2</sup> / (<em>p</em><sup>2</sup> + 2<em>pq</em>) = <em>p</em> / (1 + <em>q</em>) = (1 &minus; <em>q</em>)/(1 + <em>q</em>). Substituting <em>w</em><sub>HWE</sub> into Equation (1) gives the HWE-calibrated offspring probability:
+  </p>
+  <div class="equation-block">
+    <div class="equation-math">
+      <em>P</em><sub>HWE</sub>(Dom offspring | Dom &times; Rec) = <span class="frac"><span class="frac-num">1</span><span class="frac-den">1 + <em>q</em></span></span>, &emsp; <em>P</em><sub>HWE</sub>(Rec offspring | Dom &times; Rec) = <span class="frac"><span class="frac-num"><em>q</em></span><span class="frac-den">1 + <em>q</em></span></span>
+    </div>
+    <div class="equation-num">(2)</div>
+  </div>
+  <p>
+    Notably, Equation (2) matches the spreadsheet's 75% heuristic if and only if <em>q</em> = 1/3 (so <em>p</em> = 2/3, corresponding to a dominant phenotype prevalence of 88.9%). For rare autosomal dominant traits (<em>p</em> &ll; 1, <em>q</em> &rarr; 1), virtually all affected individuals are heterozygotes (<em>w</em><sub>HWE</sub> &rarr; 0), and <em>P</em><sub>HWE</sub>(Dom offspring) converges to <strong>50%</strong> rather than 75%.
+  </p>
+  <p>
+    <strong>3. Dominant &times; Dominant ({<em>DD</em>, <em>Dd</em>} &times; {<em>DD</em>, <em>Dd</em>}):</strong> Recessive offspring arise exclusively when both parents are heterozygotes (probability (1 &minus; <em>w</em>)<sup>2</sup>), and with conditional probability 1/4 in that cross. Therefore:
+  </p>
+  <div class="equation-block">
+    <div class="equation-math">
+      <em>P</em>(Dom offspring | Dom &times; Dom) = 1 &minus; <span class="frac"><span class="frac-num">(1 &minus; <em>w</em>)<sup>2</sup></span><span class="frac-den">4</span></span>
+    </div>
+    <div class="equation-num">(3)</div>
+  </div>
+  <p>
+    Under the spreadsheet's uniform prior (<em>w</em> = 0.5), Equation (3) evaluates to 1 &minus; (0.25 &times; 0.25) = 15/16 = <strong>93.75%</strong> dominant (6.25% recessive), whereas the conditional probability given two known heterozygotes (<em>Dd</em> &times; <em>Dd</em>) is 75%. Under HWE priors, Equation (3) becomes 1 &minus; [<em>q</em> / (1 + <em>q</em>)]<sup>2</sup>.
+  </p>
+
+  <h3>2.3 Literature-Based Genetic Architecture Classification</h3>
+  <p>
+    Each of the 34 distinct traits was assigned to one of four mutually exclusive genetic-architecture tiers based on peer-reviewed human genetics literature (Yamamoto et al., 1990; Kim et al., 2003; Eiberg et al., 2008; Eriksson et al., 2010; McDonald, 2011; Shaffer et al., 2017; Yengo et al., 2022):
+  </p>
+  <p>
+    <strong>Tier A &mdash; Classical Mendelian:</strong> Traits primarily governed by a single well-characterized locus (autosomal dominant, autosomal recessive, codominant, or X-linked recessive), acknowledging rare locus heterogeneity or incomplete penetrance where applicable.
+    <strong>Tier B &mdash; Oligogenic / Major-Locus:</strong> Traits strongly influenced by one or a few major-effect loci (e.g., <em>TAS2R38</em>, <em>HERC2</em>/<em>OCA2</em>, <em>OR2M7</em>, <em>MC1R</em>) alongside polygenic modifiers, variable expressivity, or environmental exposure.
+    <strong>Tier C &mdash; Polygenic / Quantitative Morphological:</strong> Continuous anatomical or pigmentation traits controlled by tens to thousands of loci of small effect.
+    <strong>Tier D &mdash; Complex Multifactorial:</strong> Physiological, behavioral, sensory, or clinical traits reflecting polygenic susceptibility interacting substantially with environmental, developmental, or lifestyle factors.
+  </p>
+
+  <h2>3. Results</h2>
+
+  <h3>3.1 Complete Inventory and Genetic-Architecture Audit</h3>
+  <p>
+    Tables 1 and 2 preserve all 36 raw spreadsheet rows verbatim alongside audited probabilities and modern genetic-architecture classifications. Across the 34 distinct traits, only <strong>6 traits (17.6%)</strong> fall into the Classical Mendelian tier: ABO blood group, RhD blood factor, red&ndash;green color vision deficiency, monogenic dwarfism (e.g., achondroplasia), isolated polydactyly, and congenital piebaldism (white forelock). Another <strong>6 traits (17.6%)</strong> exhibit oligogenic or major-locus architecture with substantial modifiers or variable expressivity. The remaining <strong>22 traits (64.7%)</strong>&mdash;comprising 13 polygenic quantitative morphological traits (38.2%) and 9 complex multifactorial traits (26.5%)&mdash;cannot be validly modeled with single-locus Punnett squares (Figure 1). Overall, 82.4% (28/34) of the cataloged traits depart meaningfully from strict single-gene Mendelian inheritance.
+  </p>
+
+  <div class="figure-grid">
+    <div class="figure-card">
+      <svg viewBox="0 0 340 205" width="100%" role="img" aria-label="Distribution of 34 inventoried traits by genetic architecture">
+        <text x="10" y="16" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#1e3a5f">Trait Count by Genetic Architecture (n = 34)</text>
+
+        <!-- Bar 1: Polygenic -->
+        <text x="10" y="45" font-family="Helvetica, Arial, sans-serif" font-size="8.5" fill="#1f2937">Polygenic / Quantitative</text>
+        <rect x="132" y="34" width="146" height="16" rx="2" fill="#4f46e5" />
+        <text x="284" y="45" font-family="Helvetica, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#1f2937">13 (38.2%)</text>
+
+        <!-- Bar 2: Complex Multifactorial -->
+        <text x="10" y="80" font-family="Helvetica, Arial, sans-serif" font-size="8.5" fill="#1f2937">Complex Multifactorial</text>
+        <rect x="132" y="69" width="101" height="16" rx="2" fill="#be185d" />
+        <text x="239" y="80" font-family="Helvetica, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#1f2937">9 (26.5%)</text>
+
+        <!-- Bar 3: Oligogenic / Major-Locus -->
+        <text x="10" y="115" font-family="Helvetica, Arial, sans-serif" font-size="8.5" fill="#1f2937">Oligogenic / Major-Locus</text>
+        <rect x="132" y="104" width="67.5" height="16" rx="2" fill="#d97706" />
+        <text x="205" y="115" font-family="Helvetica, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#1f2937">6 (17.6%)</text>
+
+        <!-- Bar 4: Classical Mendelian -->
+        <text x="10" y="150" font-family="Helvetica, Arial, sans-serif" font-size="8.5" fill="#1f2937">Classical Mendelian</text>
+        <rect x="132" y="139" width="67.5" height="16" rx="2" fill="#1d4ed8" />
+        <text x="205" y="150" font-family="Helvetica, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#1f2937">6 (17.6%)</text>
+
+        <!-- Axis -->
+        <line x1="132" y1="168" x2="310" y2="168" stroke="#94a3b8" stroke-width="1" />
+        <text x="132" y="180" font-family="Helvetica, Arial, sans-serif" font-size="7.5" fill="#64748b" text-anchor="middle">0</text>
+        <text x="188" y="180" font-family="Helvetica, Arial, sans-serif" font-size="7.5" fill="#64748b" text-anchor="middle">5</text>
+        <text x="244" y="180" font-family="Helvetica, Arial, sans-serif" font-size="7.5" fill="#64748b" text-anchor="middle">10</text>
+        <text x="300" y="180" font-family="Helvetica, Arial, sans-serif" font-size="7.5" fill="#64748b" text-anchor="middle">15</text>
+        <text x="220" y="196" font-family="Helvetica, Arial, sans-serif" font-size="7.8" fill="#475569" text-anchor="middle">Number of distinct traits</text>
+      </svg>
+      <div class="figure-caption">
+        <strong>Figure 1.</strong> Classification of the 34 distinct human traits in the source spreadsheet into modern genetic-architecture tiers. Only 17.6% approximate single-locus Mendelian inheritance.
+      </div>
+    </div>
+
+    <div class="figure-card">
+      <svg viewBox="0 0 340 205" width="100%" role="img" aria-label="HWE-calibrated offspring dominant probability versus uniform prior heuristic">
+        <text x="10" y="16" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#1e3a5f">Dom &times; Rec Offspring P(Dom): HWE vs. 75% Rule</text>
+
+        <!-- Grid lines -->
+        <line x1="46" y1="32" x2="316" y2="32" stroke="#e2e8f0" stroke-width="0.7" />
+        <line x1="46" y1="75.3" x2="316" y2="75.3" stroke="#e2e8f0" stroke-width="0.7" />
+        <line x1="46" y1="118.7" x2="316" y2="118.7" stroke="#e2e8f0" stroke-width="0.7" />
+        <line x1="46" y1="162" x2="316" y2="162" stroke="#94a3b8" stroke-width="1" />
+        <line x1="46" y1="32" x2="46" y2="162" stroke="#94a3b8" stroke-width="1" />
+
+        <!-- Y labels -->
+        <text x="41" y="35" font-family="Helvetica, Arial, sans-serif" font-size="7.5" fill="#475569" text-anchor="end">100%</text>
+        <text x="41" y="78" font-family="Helvetica, Arial, sans-serif" font-size="7.5" fill="#475569" text-anchor="end">80%</text>
+        <text x="41" y="121" font-family="Helvetica, Arial, sans-serif" font-size="7.5" fill="#475569" text-anchor="end">60%</text>
+        <text x="41" y="164" font-family="Helvetica, Arial, sans-serif" font-size="7.5" fill="#475569" text-anchor="end">40%</text>
+
+        <!-- X labels -->
+        <text x="46" y="175" font-family="Helvetica, Arial, sans-serif" font-size="7.5" fill="#475569" text-anchor="middle">0.0</text>
+        <text x="113.5" y="175" font-family="Helvetica, Arial, sans-serif" font-size="7.5" fill="#475569" text-anchor="middle">0.25</text>
+        <text x="181" y="175" font-family="Helvetica, Arial, sans-serif" font-size="7.5" fill="#475569" text-anchor="middle">0.50</text>
+        <text x="248.5" y="175" font-family="Helvetica, Arial, sans-serif" font-size="7.5" fill="#475569" text-anchor="middle">0.75</text>
+        <text x="316" y="175" font-family="Helvetica, Arial, sans-serif" font-size="7.5" fill="#475569" text-anchor="middle">1.0</text>
+        <text x="181" y="193" font-family="Helvetica, Arial, sans-serif" font-size="7.8" fill="#475569" text-anchor="middle">Recessive allele frequency (q)</text>
+
+        <!-- Horizontal 75% heuristic line -->
+        <line x1="46" y1="86.2" x2="316" y2="86.2" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="4,3" />
+        <text x="312" y="81.5" font-family="Helvetica, Arial, sans-serif" font-size="7.4" font-weight="600" fill="#dc2626" text-anchor="end">Spreadsheet 75% heuristic</text>
+
+        <!-- Curve P = 1/(1+q) -->
+        <polyline fill="none" stroke="#1d4ed8" stroke-width="2"
+          points="46,32 73,51.7 100,68.1 136,86.2 181,104.2 235,121.2 275.5,131.5 316,140.3" />
+
+        <!-- Intersection dot at q = 1/3 -->
+        <circle cx="136" cy="86.2" r="3.2" fill="#1e3a5f" />
+        <line x1="138" y1="83" x2="148" y2="66" stroke="#1e3a5f" stroke-width="0.7" />
+        <text x="150" y="65" font-family="Helvetica, Arial, sans-serif" font-size="7.3" font-weight="600" fill="#1e3a5f">Exact match at q = 1/3</text>
+
+        <!-- Rare dominant annotation -->
+        <circle cx="316" cy="140.3" r="2.8" fill="#1d4ed8" />
+        <text x="310" y="153" font-family="Helvetica, Arial, sans-serif" font-size="7.2" fill="#1d4ed8" text-anchor="end">Rare dominant: P &rarr; 50%</text>
+      </svg>
+      <div class="figure-caption">
+        <strong>Figure 2.</strong> Marginal probability <em>P</em><sub>HWE</sub>(Dom) = 1/(1+<em>q</em>) for a Dominant &times; Recessive pairing versus the spreadsheet's constant 75% uniform-prior rule.
+      </div>
+    </div>
+  </div>
+
+  <div class="table-wrapper">
+    <div class="table-caption">
+      <strong>Table 1.</strong> Section I observational trait inventory (14 raw rows) preserved verbatim from the source spreadsheet alongside contemporary genetic-architecture classifications.
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 4%;">#</th>
+          <th style="width: 22%;">Spreadsheet Trait</th>
+          <th style="width: 14%;">Subject A (Ashley)</th>
+          <th style="width: 14%;">Subject B (Drew)</th>
+          <th style="width: 10%;">Spreadsheet Pheno</th>
+          <th style="width: 16%;">Architecture Tier</th>
+          <th style="width: 20%;">Key Genetic Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Earlobe attachment</td>
+          <td>further</td>
+          <td>closer detached</td>
+          <td class="muted">&mdash;</td>
+          <td><span class="badge b-poly">Polygenic</span></td>
+          <td>Continuous; &ge;49 GWAS loci (Shaffer et al., 2017)</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Tongue rolling</td>
+          <td>yes</td>
+          <td>semi</td>
+          <td class="muted">&mdash;</td>
+          <td><span class="badge b-multi">Multifactorial</span></td>
+          <td>Twin discordance; learned motor component (McDonald, 2011)</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Dimples</td>
+          <td>no</td>
+          <td>yes</td>
+          <td class="muted">&mdash;</td>
+          <td><span class="badge b-poly">Polygenic</span></td>
+          <td>Variable facial zygomaticus musculature; age-variable</td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td>Handedness</td>
+          <td>right</td>
+          <td>right</td>
+          <td class="muted">&mdash;</td>
+          <td><span class="badge b-multi">Multifactorial</span></td>
+          <td>Weak polygenic heritability + developmental factors</td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td>Freckles</td>
+          <td>no</td>
+          <td>no</td>
+          <td class="muted">&mdash;</td>
+          <td><span class="badge b-oligo">Oligogenic</span></td>
+          <td>Major loci (<em>MC1R</em>, <em>IRF4</em>, <em>BNC2</em>) + UV exposure</td>
+        </tr>
+        <tr>
+          <td>6</td>
+          <td>Curly hair</td>
+          <td>no</td>
+          <td>yes</td>
+          <td class="muted">&mdash;</td>
+          <td><span class="badge b-poly">Polygenic</span></td>
+          <td><em>TCHH</em>, <em>EDAR</em>, <em>WNT10A</em>, and additional loci</td>
+        </tr>
+        <tr>
+          <td>7</td>
+          <td>Color blindness</td>
+          <td>no</td>
+          <td>no</td>
+          <td>no</td>
+          <td><span class="badge b-mendel">Mendelian</span></td>
+          <td>X-linked recessive (<em>OPN1LW</em>/<em>OPN1MW</em>); mother could still be carrier</td>
+        </tr>
+        <tr>
+          <td>8</td>
+          <td>Hairline shape<sup>&dagger;</sup></td>
+          <td>full</td>
+          <td>widows peak</td>
+          <td class="muted">&mdash;</td>
+          <td><span class="badge b-poly">Polygenic</span></td>
+          <td>Duplicates Row 20; continuous anterior hairline</td>
+        </tr>
+        <tr>
+          <td>9</td>
+          <td>Asparagus smells</td>
+          <td>yes</td>
+          <td>no</td>
+          <td class="muted">&mdash;</td>
+          <td><span class="badge b-oligo">Oligogenic</span></td>
+          <td><em>OR2M7</em> olfactory locus (rs4481887; Eriksson et al., 2010)</td>
+        </tr>
+        <tr>
+          <td>10</td>
+          <td>PTC bitter tasting</td>
+          <td class="muted">unrecorded</td>
+          <td class="muted">unrecorded</td>
+          <td class="muted">&mdash;</td>
+          <td><span class="badge b-oligo">Oligogenic</span></td>
+          <td><em>TAS2R38</em> explains 55&ndash;85% of variance (Kim et al., 2003)</td>
+        </tr>
+        <tr>
+          <td>11</td>
+          <td>Bent pinkie (clinodactyly)</td>
+          <td>no</td>
+          <td>no</td>
+          <td class="muted">&mdash;</td>
+          <td><span class="badge b-oligo">Oligogenic</span></td>
+          <td>Often familial with incomplete penetrance / variable expressivity</td>
+        </tr>
+        <tr>
+          <td>12</td>
+          <td>Chin cleft</td>
+          <td>slight</td>
+          <td>slight</td>
+          <td class="muted">&mdash;</td>
+          <td><span class="badge b-poly">Polygenic</span></td>
+          <td>Continuous mandibular symphysis variation (McDonald, 2011)</td>
+        </tr>
+        <tr>
+          <td>13</td>
+          <td>Ring finger &gt; index (2D:4D)</td>
+          <td>yes</td>
+          <td>yes</td>
+          <td class="muted">&mdash;</td>
+          <td><span class="badge b-multi">Multifactorial</span></td>
+          <td>Polygenic + prenatal hormonal environment</td>
+        </tr>
+        <tr>
+          <td>14</td>
+          <td>Allergies</td>
+          <td>no; yes to ant</td>
+          <td>yes to different</td>
+          <td class="muted">&mdash;</td>
+          <td><span class="badge b-multi">Multifactorial</span></td>
+          <td>Polygenic atopic predisposition + allergen exposure</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="table-note">
+      <sup>&dagger;</sup>Row 8 (<span class="code-inline">hairline shape</span>) overlaps directly with Row 20 (<span class="code-inline">widows peak</span>) in Section II and is counted once in the 34-trait summary.
+    </div>
+  </div>
+
+  <div class="table-wrapper">
+    <div class="table-caption">
+      <strong>Table 2.</strong> Section II classical dominant/recessive trait table (22 raw rows) with verbatim spreadsheet entries, audited uniform-prior Mendelian expectations, discrepancy flags, and modern genetic classifications.
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 3%;">#</th>
+          <th style="width: 17%;">Putative Dom / Rec Pair</th>
+          <th style="width: 11%;">Subject A (Ashley)</th>
+          <th style="width: 12%;">Subject B (Drew)</th>
+          <th style="width: 15%;">Spreadsheet Output</th>
+          <th style="width: 13%;">Audited Uniform Prior (<em>w</em>=0.5)</th>
+          <th style="width: 14%;">Audit Flag</th>
+          <th style="width: 15%;">Architecture Tier</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>15</td>
+          <td>A blood type / O blood type</td>
+          <td>O</td>
+          <td>A (Ao or AAorAb)</td>
+          <td>3/4 A 1/4 O; 100% (AO); Ao/bo 50%; 75% (A or B)</td>
+          <td>75% A, 25% O (if Type A: <em>I<sup>A</sup>I<sup>A</sup></em> or <em>I<sup>A</sup>i</em>)</td>
+          <td><span class="flag">Scope:</span> <em>I<sup>A</sup>I<sup>B</sup></em> is Type AB, not A</td>
+          <td><span class="badge b-mendel">Mendelian</span></td>
+        </tr>
+        <tr>
+          <td>16</td>
+          <td>Abundant / Little body hair</td>
+          <td>L</td>
+          <td>L</td>
+          <td>100% (LL) &rarr; 100% little</td>
+          <td>100% Rec</td>
+          <td><span class="ok">Consistent</span></td>
+          <td><span class="badge b-poly">Polygenic</span></td>
+        </tr>
+        <tr>
+          <td>17</td>
+          <td>Astigmatism / Normal vision</td>
+          <td>A (AA or An)</td>
+          <td>A</td>
+          <td>100% (AA); .25 nn .5 An .25 AA; 75% astigmatism</td>
+          <td><strong>93.75%</strong> Dom, 6.25% Rec</td>
+          <td><span class="flag">Math:</span> Used conditional <em>An&times;An</em> (75%)</td>
+          <td><span class="badge b-multi">Multifactorial</span></td>
+        </tr>
+        <tr>
+          <td>18</td>
+          <td>B blood type / O blood type<sup>&ddagger;</sup></td>
+          <td>O</td>
+          <td class="muted">blank</td>
+          <td class="muted">&mdash;</td>
+          <td>Merged with Row 15 (ABO)</td>
+          <td><span class="muted">Split ABO locus</span></td>
+          <td><span class="badge b-mendel">Mendelian</span></td>
+        </tr>
+        <tr>
+          <td>19</td>
+          <td>Baldness (male) / Not bald</td>
+          <td>N</td>
+          <td>N</td>
+          <td>(100% not bald)</td>
+          <td>100% Rec (autosomal); carrier risk if sex-influenced</td>
+          <td><span class="flag">Model:</span> Ignores sex-influenced &amp; X-linked <em>AR</em></td>
+          <td><span class="badge b-poly">Polygenic</span></td>
+        </tr>
+        <tr>
+          <td>20</td>
+          <td>Widow's peak / [Straight]<sup>&dagger;</sup></td>
+          <td>N</td>
+          <td>Y</td>
+          <td class="muted">&mdash;</td>
+          <td>75% Dom, 25% Rec</td>
+          <td><span class="muted">Duplicates Row 8</span></td>
+          <td><span class="badge b-poly">Polygenic</span></td>
+        </tr>
+        <tr>
+          <td>21</td>
+          <td>Broad lips / Thin lips</td>
+          <td>thin</td>
+          <td>broad (Bn or BB)</td>
+          <td>100% Bn; 50/50 &rarr; 75% broad</td>
+          <td>75% Dom, 25% Rec</td>
+          <td><span class="ok">Consistent</span></td>
+          <td><span class="badge b-poly">Polygenic</span></td>
+        </tr>
+        <tr>
+          <td>22</td>
+          <td>Broad nose / Narrow nose</td>
+          <td>narrow</td>
+          <td>broad (Bn or BB)</td>
+          <td>100% Bn; 50%thin / 50% broad &rarr; 75% broad</td>
+          <td>75% Dom, 25% Rec</td>
+          <td><span class="flag">Typo:</span> "thin" copied from Row 21</td>
+          <td><span class="badge b-poly">Polygenic</span></td>
+        </tr>
+        <tr>
+          <td>23</td>
+          <td>Dwarfism / Normal growth</td>
+          <td>normal</td>
+          <td>normal</td>
+          <td>100% Normal growth</td>
+          <td>100% Rec (excl. <em>de novo</em>)</td>
+          <td><span class="ok">Consistent</span> (~80% <em>FGFR3</em> <em>de novo</em>)</td>
+          <td><span class="badge b-mendel">Mendelian</span></td>
+        </tr>
+        <tr>
+          <td>24</td>
+          <td>Hazel or green / Blue or gray eyes</td>
+          <td>blue</td>
+          <td>green</td>
+          <td class="muted">&mdash;</td>
+          <td>75% Dom, 25% Rec</td>
+          <td><span class="muted">Uncomputed</span></td>
+          <td><span class="badge b-oligo">Oligogenic</span></td>
+        </tr>
+        <tr>
+          <td>25</td>
+          <td>High BP / Normal BP</td>
+          <td>normal/low</td>
+          <td>high</td>
+          <td class="muted">&mdash;</td>
+          <td>75% Dom, 25% Rec</td>
+          <td><span class="muted">Uncomputed</span></td>
+          <td><span class="badge b-multi">Multifactorial</span></td>
+        </tr>
+        <tr>
+          <td>26</td>
+          <td>Large eyes / Small eyes</td>
+          <td class="muted">unrecorded</td>
+          <td class="muted">unrecorded</td>
+          <td class="muted">&mdash;</td>
+          <td class="muted">N/A</td>
+          <td><span class="muted">Unrecorded</span></td>
+          <td><span class="badge b-poly">Polygenic</span></td>
+        </tr>
+        <tr>
+          <td>27</td>
+          <td>Migraine / Normal</td>
+          <td>normal</td>
+          <td>normal</td>
+          <td>100% Normal</td>
+          <td>100% Rec</td>
+          <td><span class="ok">Consistent</span></td>
+          <td><span class="badge b-multi">Multifactorial</span></td>
+        </tr>
+        <tr>
+          <td>28</td>
+          <td>Epicanthic fold / No fold</td>
+          <td>no</td>
+          <td>no</td>
+          <td>No fold</td>
+          <td>100% Rec</td>
+          <td><span class="ok">Consistent</span></td>
+          <td><span class="badge b-poly">Polygenic</span></td>
+        </tr>
+        <tr>
+          <td>29</td>
+          <td>Nearsightedness / Normal</td>
+          <td>normal (rr)</td>
+          <td>nearsighted (RR or Rr)</td>
+          <td>100% rR; 50/50 (summary blank)</td>
+          <td>75% Dom, 25% Rec</td>
+          <td><span class="ok">Consistent</span> (summary omitted)</td>
+          <td><span class="badge b-multi">Multifactorial</span></td>
+        </tr>
+        <tr>
+          <td>30</td>
+          <td>Rh factor (+) / Rh (&minus;)</td>
+          <td>normal</td>
+          <td>low (ll)</td>
+          <td class="muted">&mdash;</td>
+          <td>75% Rh+, 25% Rh&minus;</td>
+          <td><span class="muted">Uncomputed</span> (<em>RHD</em> Mendelian)</td>
+          <td><span class="badge b-mendel">Mendelian</span></td>
+        </tr>
+        <tr>
+          <td>31</td>
+          <td>Second toe longest / Big toe</td>
+          <td>second (21 or 22)</td>
+          <td>big toe (11)</td>
+          <td>100% 2nd; 50/50 &rarr; 75% 2nd</td>
+          <td>75% Dom, 25% Rec</td>
+          <td><span class="ok">Consistent</span></td>
+          <td><span class="badge b-poly">Polygenic</span></td>
+        </tr>
+        <tr>
+          <td>32</td>
+          <td>Short stature / Tall stature</td>
+          <td>tall</td>
+          <td>normal</td>
+          <td class="muted">&mdash;</td>
+          <td class="muted">Ambiguous (intermediate)</td>
+          <td><span class="muted">Continuous trait</span></td>
+          <td><span class="badge b-poly">Polygenic</span></td>
+        </tr>
+        <tr>
+          <td>33</td>
+          <td>Six fingers / Five fingers</td>
+          <td>five fingers</td>
+          <td>five fingers</td>
+          <td>5</td>
+          <td>100% Rec</td>
+          <td><span class="ok">Consistent</span></td>
+          <td><span class="badge b-mendel">Mendelian</span></td>
+        </tr>
+        <tr>
+          <td>34</td>
+          <td>Webbed fingers / Normal</td>
+          <td>normal</td>
+          <td>slight webbage</td>
+          <td class="muted">&mdash;</td>
+          <td>75% Dom (if monogenic)</td>
+          <td><span class="muted">Uncomputed</span></td>
+          <td><span class="badge b-oligo">Oligogenic</span></td>
+        </tr>
+        <tr>
+          <td>35</td>
+          <td>Tone deafness / Normal hearing</td>
+          <td>normal (TD,TD or TD,td)</td>
+          <td>tone deaf (td,td)</td>
+          <td>100% normal (Td) &rarr; 75% Td</td>
+          <td><strong>Inversion:</strong> header says Dom=deaf; geno says Dom=normal</td>
+          <td><span class="flag">Inversion:</span> Allele polarity flipped</td>
+          <td><span class="badge b-multi">Multifactorial</span></td>
+        </tr>
+        <tr>
+          <td>36</td>
+          <td>White hair streak / Normal</td>
+          <td>white (WW or Wn)</td>
+          <td>normal (nn)</td>
+          <td>100$ white (Wn); 50/50 &rarr; 75% White</td>
+          <td>75% (<em>w</em>=0.5); <strong>~50%</strong> HWE (rare)</td>
+          <td><span class="flag">Typo &amp; Prior:</span> "100$"; rare Dom &rarr; 50%</td>
+          <td><span class="badge b-mendel">Mendelian</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="table-note">
+      <sup>&dagger;</sup>Duplicates Row 8. <sup>&ddagger;</sup>Row 18 represents the B allele of the same ABO locus as Row 15. Original wording "Mongolian Fold" (Row 28) is standardized in Table 2 to its modern anatomical term, <em>epicanthic fold</em>, while retained verbatim in <span class="code-inline">dataset_traits.tsv</span>.
+    </div>
+  </div>
+
+  <h3>3.2 Specific Mathematical and Coding Discrepancies Identified</h3>
+  <p>
+    Even holding the single-locus Mendelian assumption fixed, auditing the spreadsheet's internal logic revealed five concrete errors or ambiguities:
+  </p>
+  <ol class="audit-list">
+    <li><strong>Marginal vs. Conditional Probability Mismatch (Row 17, Astigmatism):</strong> Both parents express the putative dominant trait (<span class="code-inline">A (AA or An)</span> &times; <span class="code-inline">A</span>). The spreadsheet lists both the homozygous outcome (<span class="code-inline">100% (AA)</span>) and the double-heterozygote outcome (<span class="code-inline">.25 nn .5 An .25 AA</span>), then records <span class="code-inline">75% astigmatism</span> in the summary column. However, 75% is the conditional probability given that <em>both</em> parents are heterozygotes (<em>An</em> &times; <em>An</em>). Under the uniform 50/50 genotype prior used across all other rows, three of the four equally likely parental genotype pairs (<em>AA</em>&times;<em>AA</em>, <em>AA</em>&times;<em>An</em>, <em>An</em>&times;<em>AA</em>) yield 100% dominant offspring, making the true uniform-prior marginal expectation 15/16 = <strong>93.75%</strong> (Equation 3).</li>
+    <li><strong>Allele-Dominance Polarity Inversion (Row 35, Tone Deafness):</strong> The left-hand reference columns define tone deafness as dominant and normal pitch perception as recessive. Yet in the parental genotype entries, Subject A (<span class="code-inline">normal</span>) is coded with dominant alleles <span class="code-inline">(TD,TD) or (TD,td)</span> and Subject B (<span class="code-inline">tone deaf</span>) as homozygous recessive <span class="code-inline">(td,td)</span>, yielding <span class="code-inline">75% Td</span> (normal). Following the table's own header polarity would instead assign Subject A <span class="code-inline">td,td</span> and Subject B <span class="code-inline">TD,TD or TD,td</span>, predicting 75% tone deafness under the uniform prior.</li>
+    <li><strong>ABO Phenotype&ndash;Genotype Scope Conflation (Row 15):</strong> Subject B's blood type is listed as <span class="code-inline">A (Ao or AAorAb)</span>. Because alleles <em>I<sup>A</sup></em> and <em>I<sup>B</sup></em> are codominant (Yamamoto et al., 1990), genotype <em>I<sup>A</sup>I<sup>B</sup></em> expresses blood type AB, not blood type A. Including <span class="code-inline">Ab</span> generated the spreadsheet's <span class="code-inline">Ao (50%) or bo (50%)</span> branch and <span class="code-inline">75% (A or B)</span> summary. Conditioning properly on a Type A phenotype restricts Subject B to {<em>I<sup>A</sup>I<sup>A</sup></em>, <em>I<sup>A</sup>i</em>}, yielding 75% Type A / 25% Type O under a uniform prior (or ~58% Type A / ~42% Type O under typical European-ancestry HWE allele frequencies where <em>p<sub>A</sub></em> &approx; 0.26, <em>p<sub>O</sub></em> &approx; 0.66, so <em>w</em><sub>HWE</sub> = <em>p<sub>A</sub></em>/(<em>p<sub>A</sub></em> + 2<em>p<sub>O</sub></em>) &approx; 0.165).</li>
+    <li><strong>Sex-Influenced and X-Linked Carrier Omissions (Rows 7 &amp; 19):</strong> For male pattern baldness (Row 19), two non-bald parents (<span class="code-inline">N &times; N</span>) were assigned <span class="code-inline">100% not bald</span>. Even within the classical textbook sex-influenced model, a non-bald female can be a heterozygous carrier (<em>Bb</em>) capable of transmitting the baldness allele to sons; biologically, androgenetic alopecia is polygenic with a major X-linked androgen receptor (<em>AR</em>) locus inherited by sons exclusively from the mother. Similarly, for red&ndash;green color blindness (Row 7, X-linked recessive), an unaffected mother can still be an obligate or silent carrier, giving male offspring a non-zero risk despite both parents reporting <span class="code-inline">no</span>.</li>
+    <li><strong>Data Hygiene, Duplicate Entries, and Prior Bias for Rare Dominant Traits (Rows 8/20, 22, 36):</strong> Hairline shape appears twice (Rows 8 and 20), PTC tasting and eye size are unrecorded, Row 22 carries a copy-paste artifact (<span class="code-inline">50%thin</span> from Row 21's lip breadth), and Row 36 contains a formatting typo (<span class="code-inline">100$</span> for <span class="code-inline">100%</span>). More fundamentally, for a genuinely rare autosomal dominant condition such as congenital piebaldism (white forelock, <em>KIT</em> gene; Row 36), the uniform <em>w</em> = 0.5 prior inflates the expected transmission probability from its realistic ~50% (Equation 2, <em>q</em> &rarr; 1) to 75%.</li>
+  </ol>
+
+  <h2>4. Discussion</h2>
+  <p>
+    Our audit highlights two complementary lessons for genetics education and public scientific literacy. First, <strong>biological model misspecification dominates informal human trait checklists</strong>. Nearly two-thirds (64.7%) of the traits inventoried in this spreadsheet are polygenic morphological or complex multifactorial phenotypes, and several of the most iconic classroom examples have been thoroughly refuted by modern genomic studies. Earlobe attachment, long treated as binary dominant/recessive, is continuously distributed and associated with at least 49 independent genetic loci across multiethnic cohorts (Shaffer et al., 2017). Adult height, binarized in Row 32 as "short" versus "tall," is the quintessential polygenic trait, with a saturated GWAS of 5.4 million individuals identifying 12,111 independent common variants spanning roughly 21% of the genome (Yengo et al., 2022). Even traits with a single major molecular switch&mdash;such as blue versus non-blue iris pigmentation governed largely by the <em>HERC2</em> regulatory variant rs12913832 acting on <em>OCA2</em> (Eiberg et al., 2008), PTC bitter sensitivity governed primarily by <em>TAS2R38</em> haplotypes (Kim et al., 2003), or olfactory detection of urinary asparagus metabolites linked to rs4481887 near <em>OR2M7</em> (Eriksson et al., 2010)&mdash;exhibit modifier loci, incomplete penetrance, or continuous quantitative variation that classical binary Punnett squares obscure.
+  </p>
+  <p>
+    Second, <strong>even when a single-locus Mendelian model is appropriate, uncalibrated genotype priors systematically distort risk estimates</strong>. In the two genuine, common autosomal Mendelian traits in this dataset where the parents are phenotypically discordant&mdash;ABO blood group (Row 15) and RhD factor (Row 30)&mdash;the true offspring probabilities depend directly on population allele frequencies via Hardy&ndash;Weinberg carrier probabilities (Equation 2), not on an arbitrary 50/50 split between homozygotes and heterozygotes. For rare autosomal dominant traits (Row 36, congenital piebaldism), homozygotes are virtually absent (and sometimes embryonically lethal or severely affected), meaning an affected parent is almost certainly heterozygous and transmits the allele with probability 50%, not 75%. Making the prior <em>w</em> explicit turns a static Punnett-square exercise into an accessible introduction to Bayesian genetic counseling.
+  </p>
+  <p>
+    Several limitations of this case study should be noted. The underlying dataset comprises a single self-reported dyad (<em>N</em> = 2) with no molecular confirmation of ABO, RhD, or other genotypes, no clinical adjudication of medical phenotypes (such as astigmatism, hypertension, migraine, or congenital amusia), and no observed offspring data against which predictions could be empirically tested. Moreover, qualitative labels such as <span class="code-inline">further</span> vs. <span class="code-inline">closer detached</span> earlobes, <span class="code-inline">semi</span> tongue rolling, and <span class="code-inline">slight webbage</span> themselves underscore the continuous nature of traits forced into binary categories. These limitations are intrinsic to informal trait inventories and directly motivate the pedagogical audit presented here.
+  </p>
+
+  <h2>5. Conclusion</h2>
+  <p>
+    Auditing a 36-row, two-parent human trait spreadsheet reveals why classical Punnett-square checklists fail both biologically and probabilistically when applied uncritically to everyday human phenotypes. Only 6 of 34 distinct inventoried traits (17.6%) approximate single-locus Mendelian inheritance, while 82.4% reflect oligogenic, polygenic, or multifactorial architectures. Simultaneously, the spreadsheet's pervasive 75% dominant-offspring heuristic reflects an unstated uniform prior over parental genotypes that diverges from Hardy&ndash;Weinberg equilibrium whenever <em>q</em> &ne; 1/3, and manual construction introduced five subtle coding and probability errors. Rather than discarding personal trait inventories from science education, explicitly auditing their mathematical priors and modern genomic architectures provides a concrete, self-contained framework for teaching Bayesian reasoning and complex-trait genetics.
+  </p>
+
+  <h2>Data Availability</h2>
+  <p>
+    The complete raw phenotypic inventory transcribed from the original two-parent spreadsheet is preserved in Tables 1 and 2 and in the accompanying UTF-8 tab-separated file <span class="code-inline">dataset_traits.tsv</span>. Both subjects are identified solely by first-name labels as present in the source sheet, and no clinical identifiers or molecular genetic records are included.
+  </p>
+
+  <h2>References</h2>
+  <ul class="references">
+    <li>Eiberg, H., Troelsen, J., Nielsen, M., Mikkelsen, A., Mengel-From, J., Kjaer, K. W., &amp; Hansen, L. (2008). Blue eye color in humans may be caused by a perfectly associated founder mutation in a regulatory element located within the <em>HERC2</em> gene inhibiting <em>OCA2</em> expression. <em>Human Genetics</em>, 123(2), 177&ndash;187. https://doi.org/10.1007/s00439-007-0460-x</li>
+    <li>Eriksson, N., Macpherson, J. M., Tung, J. Y., Hon, L. S., Naughton, B., Saxonov, S., Avey, L., Wojcicki, A., Pe'er, I., &amp; Mountain, J. (2010). Web-based, participant-driven studies yield novel genetic associations for common traits. <em>PLoS Genetics</em>, 6(6), e1000993. https://doi.org/10.1371/journal.pgen.1000993</li>
+    <li>Kim, U.-K., Jorgenson, E., Coon, H., Leppert, M., Risch, N., &amp; Drayna, D. (2003). Positional cloning of the human quantitative trait locus underlying taste sensitivity to phenylthiocarbamide. <em>Science</em>, 299(5610), 1221&ndash;1225. https://doi.org/10.1126/science.1080190</li>
+    <li>McDonald, J. H. (2011). <em>Myths of Human Genetics</em>. Sparky House Publishing, Baltimore, MD.</li>
+    <li>Shaffer, J. R., Li, J., Lee, M. K., Roosenboom, J., Orlova, E., Adhikari, K., Gallo, C., Poletti, G., Schuler-Faccini, L., Bortolini, M. C., Canizales-Quinteros, S., Rothhammer, F., Bedoya, G., Gonz&aacute;lez-Jos&eacute;, R., Pfeffer, P. E., Wollstein, A., Kayser, M., Ruiz-Linares, A., Hinds, D. A., &hellip; Weinberg, S. M. (2017). Multiethnic GWAS reveals polygenic architecture of earlobe attachment. <em>The American Journal of Human Genetics</em>, 101(6), 913&ndash;924. https://doi.org/10.1016/j.ajhg.2017.10.001</li>
+    <li>Yamamoto, F., Clausen, H., White, T., Marken, J., &amp; Hakomori, S. (1990). Molecular genetic basis of the histo-blood group ABO system. <em>Nature</em>, 345(6272), 229&ndash;233. https://doi.org/10.1038/345229a0</li>
+    <li>Yengo, L., Vedantam, S., Marouli, E., Sidorenko, J., Bartell, E., Sakaue, S., Graff, M., Eliasen, A. U., Jiang, Y., Raghavan, S., Miao, J., Arias, J. D., Graham, S. E., Mukamel, R. E., Spracklen, C. N., Yin, X., Chen, S.-H., Ferreira, T., Highland, H. M., &hellip; Hirschhorn, J. N. (2022). A saturated map of common genetic variants associated with human height. <em>Nature</em>, 610(7933), 704&ndash;712. https://doi.org/10.1038/s41586-022-05275-y</li>
+  </ul>
+
+</body>
+</html>
